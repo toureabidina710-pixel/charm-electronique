@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CHARM ÉLECTRONIQUE — Diagnostic & Programmation Auto</title>
+  <meta name="description" content="Diagnostic automobile, électronique automobile et tout type de programmation et de reprogrammation.">
+  <style>
+    :root{--bg:#0b0c10;--card:#151a23;--muted:#a6adbb;--text:#e8ecf1;--primary:#38bdf8;--accent:#22d3ee;--radius:16px}
+    *{box-sizing:border-box}html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}a{color:inherit;text-decoration:none}
+    .muted{color:var(--muted)}.btn{display:inline-block;padding:.9rem 1.25rem;border-radius:999px;background:linear-gradient(90deg,var(--primary),var(--accent));color:#001018;font-weight:800;border:1px solid #1b2a38}
+    .btn.ghost{background:transparent;border:1px solid #243043;color:var(--text)}.btn:hover{opacity:.95;transform:translateY(-1px)}
+    .header{position:sticky;top:0;background:rgba(11,12,16,.75);border-bottom:1px solid #202534;z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px}.brand{font-weight:900}
+    .hero{position:relative;min-height:62vh;display:grid;place-items:center;overflow:hidden}.overlay{position:absolute;inset:0;background:radial-gradient(60% 60% at 15% 40%,rgba(56,189,248,.2),transparent 60%),radial-gradient(60% 60% at 85% 30%,rgba(34,211,238,.18),transparent 60%)}
+    .hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:70px 0}
+    .hero h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.15;margin:.2rem 0 .6rem}.hero .sub{max-width:560px}
+    .hero-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem}.hero-gallery img{width:100%;height:120px;object-fit:cover;border-radius:12px;border:1px solid #2a3147;background:#0e0f13}
+    .section{padding:70px 0}.section.alt{background:#0f1117}h2{font-size:1.8rem;margin:0 0 1rem}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem}.card{background:var(--card);border:1px solid #21283a;border-radius:var(--radius);overflow:hidden}
+    .card .p{padding:1rem}.badge{display:inline-block;background:#162032;border:1px solid #2a3147;color:var(--muted);padding:.25rem .5rem;border-radius:6px;font-size:.8rem}.price{font-weight:800}
+    .about{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}.checks{list-style:none;margin:1rem 0 0;padding:0}.checks li{margin:.45rem 0;padding-left:1.3rem;position:relative}.checks li::before{content:"✓";position:absolute;left:0;color:var(--primary)}
+    .info{background:var(--card);border:1px solid #21283a;border-radius:var(--radius);padding:1rem}.hours{display:grid;grid-template-columns:repeat(2,1fr);gap:.4rem}.hours div{display:flex;justify-content:space-between;border-bottom:1px dashed #2a3147;padding:.25rem 0}
+    .map{width:100%;height:260px;border-radius:12px;border:1px solid #2a3147}
+    .contact{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}form{display:grid;gap:.8rem}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+    input,textarea{width:100%;padding:.8rem;border-radius:10px;border:1px solid #202534;background:#0f1220;color:var(--text)}label{display:grid;gap:.35rem}
+    .footer{padding:28px 0;border-top:1px solid #202534;background:#0f1117}.foot{display:flex;justify-content:space-between;align-items:center}
+    @media (max-width:900px){.hero-inner,.about,.contact{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header class="header"><div class="container nav">
+  <a class="brand" href="#">CHARM ÉLECTRONIQUE</a>
+  <nav><a href="#accueil">Accueil</a><a href="#services">Services</a><a href="#apropos">À propos</a><a href="#contact" class="btn">Contact</a></nav>
+</div></header>
+
+<section id="accueil" class="hero"><div class="overlay"></div><div class="container hero-inner">
+  <div>
+    <h1>Diagnostic & électronique automobile — <span class="muted">Services automobiles</span></h1>
+    <p class="sub">Diagnostic automobile, électronique automobile et tout type de programmation et de reprogrammation.</p>
+    <div style="display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap">
+      <a class="btn" href="https://wa.me/22664000998" target="_blank">WhatsApp</a>
+      <a class="btn ghost" href="tel:+22664000998">Appeler +226 64 00 09 98</a>
+      <a class="btn ghost" href="mailto:toureabidina719@gmail.com">Email</a>
+    </div>
+    <p class="muted" style="margin-top:.8rem">Make yourself rare in order to be much more valued.</p>
+  </div>
+  <div><div class="hero-gallery">
+    <img src="https://via.placeholder.com/300x200?text=Photo+1"/>
+    <img src="https://via.placeholder.com/300x200?text=Photo+2"/>
+    <img src="https://via.placeholder.com/300x200?text=Photo+3"/>
+  </div></div>
+</div></section>
+
+<section id="services" class="section"><div class="container">
+  <h2>Nos services</h2>
+  <div class="grid">
+    <article class="card"><div class="p"><span class="badge">Diag</span><h3>Diagnostic électronique</h3><p class="muted">Lecture/effacement des DTC, live data, tests actionneurs.</p><div style="display:flex;justify-content:space-between;align-items:center"><span class="price">Dès 15 000 FCFA</span><a class="btn" href="https://wa.me/22664000998">Réserver</a></div></div></article>
+    <article class="card"><div class="p"><span class="badge">ECU/BSI</span><h3>Programmation & reprogrammation</h3><p class="muted">ECU/BSI, clés, codages & calibrations.</p><div style="display:flex;justify-content:space-between;align-items:center"><span class="price">Sur devis</span><a class="btn" href="https://wa.me/22664000998">Demander</a></div></div></article>
+    <article class="card"><div class="p"><span class="badge">Maintenance</span><h3>Réparations électroniques</h3><p class="muted">Capteurs/actuateurs, faisceaux, ABS, airbag, injection.</p><div style="display:flex;justify-content:space-between;align-items:center"><span class="price">Selon intervention</span><a class="btn" href="https://wa.me/22664000998">Obtenir un prix</a></div></div></article>
+  </div>
+</div></section>
+
+<section id="apropos" class="section alt"><div class="container about">
+  <div><h2>À propos</h2><p>CHARM ÉLECTRONIQUE à Ouaga 2000. Expertise diag & électronique.</p>
+  <ul class="checks"><li>Outils pro (lecture/écriture ECU/BSI)</li><li>Interventions rapides</li><li>Support WhatsApp +226 64 00 09 98</li></ul></div>
+  <div class="info"><h3>Infos pratiques</h3>
+    <p><strong>Adresse :</strong> 9GVP+MV6, Ouaga 2000, Ouagadougou, Burkina Faso</p>
+    <p><strong>Téléphone :</strong> <a href="tel:+22664000998">+226 64 00 09 98</a><br><strong>Email :</strong> <a href="mailto:toureabidina719@gmail.com">toureabidina719@gmail.com</a></p>
+    <h4>Horaires</h4>
+    <div class="hours"><div><span>Lundi</span><span>08:00 – 20:00</span></div><div><span>Mardi</span><span>08:00 – 20:00</span></div><div><span>Mercredi</span><span>08:00 – 20:00</span></div><div><span>Jeudi</span><span>08:00 – 20:00</span></div><div><span>Vendredi</span><span>08:00 – 20:00</span></div><div><span>Samedi</span><span>08:00 – 20:00</span></div><div><span>Dimanche</span><span>10:00 – 17:30</span></div></div>
+  </div>
+</div></section>
+
+<section id="contact" class="section"><div class="container contact">
+  <div><h2>Contact & Devis</h2><p>Décrivez votre panne, nous répondons vite.</p>
+    <form action="https://formspree.io/f/xyyyo-demo" method="POST">
+      <div class="form-row"><label>Nom<input type="text" name="name" required></label><label>Téléphone<input type="tel" name="tel" placeholder="+226 64 00 09 98"></label></div>
+      <label>Email<input type="email" name="email" placeholder="toureabidina719@gmail.com" required></label>
+      <label>Message<textarea name="message" rows="5"></textarea></label>
+      <button class="btn" type="submit">Envoyer</button>
+    </form>
+  </div>
+  <iframe class="map" loading="lazy" src="https://www.google.com/maps?q=9GVP+MV6+Ouaga+2000+Ouagadougou+Burkina+Faso&output=embed"></iframe>
+</div></section>
+
+<footer class="footer"><div class="container foot"><span>© <span id="year"></span> CHARM ÉLECTRONIQUE. Tous droits réservés.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
